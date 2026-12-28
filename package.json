@@ -1,0 +1,15 @@
+{
+  "name": "agent-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev" },
+  "devDependencies": { "wrangler": "^4.0.0" },
+  "cloudflare": {
+    "bindings": {
+      "CLAUDE_KEY": { "description": "Long random key for Claude. Letters and numbers only." },
+      "MUSE_KEY": { "description": "A different long random key for Muse." },
+      "OWNER_KEY": { "description": "Your own key for the web page. Never give it to an agent." }
+    }
+  }
+}
